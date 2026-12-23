@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mencintai, studio pendamping AI romantis. Pacar virtual dan karakter buatan yang dibuat khusus untuk kamu. Rahasia aman, hangat yang jujur. Slot terbatas 3 per 3 bulan.">
+    <meta name="theme-color" content="#b23a5e">
+    <title>Mencintai | Siapa yang kamu inginkan di sini? · Lioner Studio</title>
+    <link rel="icon" type="image/png" href="https://teddy.lioner.my.id/profile-64.png">
+    <style>
+    /* aksen lioner, versi pink: no animation, no transitions, no filters, no web fonts, no js */
+    :root {
+        --bg: #fbeef2; --bg-alt: #f6e1e8; --card: #fff8fa; --line: #e3b8c6;
+        --text: #3a2129; --muted: #7a5661; --dark: #b23a5e; --on-dark: #fff;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+        font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
+    h1, h2, h3, h4 { line-height: 1.25; margin: 0 0 .5rem; }
+    p { margin: 0 0 1rem; max-width: 70ch; }
+    ul, ol { margin: 0; padding: 0; list-style: none; }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 1.25rem; }
+    .section { padding: 3rem 0; }
+    .alt { background: var(--bg-alt); }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--dark); color: var(--on-dark); padding: .6rem 1rem; }
+    .skip:focus { left: 0; z-index: 10; }
+    .open-band { background: var(--dark); color: var(--on-dark); padding: .6rem 0; font-weight: 600; }
+    .open-band p { margin: 0; max-width: none; }
+    .open-band a { color: var(--on-dark); }
+    .nav { border-bottom: 1px solid var(--line); background: var(--bg); }
+    .nav .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding-top: .5rem; padding-bottom: .25rem; }
+    .nav .container > * { margin-bottom: .25rem; }
+    .logo { font-weight: 800; font-size: 1.2rem; text-decoration: none; margin-right: 1.5rem; }
+    .nav ul { display: flex; flex-wrap: wrap; }
+    .nav li { margin-right: 1.25rem; }
+    .nav li:last-child { margin-right: 0; }
+    .nav li a { display: inline-block; padding: .55rem 0; }
+    .hero { padding: 3.5rem 0; }
+    .hero h1 { font-size: clamp(2rem, 6vw, 3rem); max-width: 18ch; color: var(--dark); }
+    .lead { font-size: 1.2rem; color: var(--muted); max-width: 46ch; }
+    .flowers { display: flex; flex-wrap: wrap; margin: 0 0 1.25rem; }
+    .flowers svg { width: 34px; height: 34px; margin-right: .6rem; }
+    .btn { display: inline-block; min-height: 44px; padding: .65rem 1.2rem; border: 2px solid var(--dark); border-radius: 999px; font-weight: 600; text-decoration: none; }
+    .btn-primary { background: var(--dark); color: var(--on-dark); }
+    .btn-secondary { background: transparent; color: var(--dark); }
+    .section h2 { font-size: 1.7rem; padding-bottom: .5rem; border-bottom: 2px solid var(--dark); margin-bottom: 1.5rem; }
+    .sub { color: var(--muted); }
+    .chat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.25rem; max-width: 56ch; }
+    .chat .them, .chat .me { margin-bottom: .75rem; }
+    .chat b { display: block; font-size: .85rem; color: var(--dark); font-weight: 600; margin-bottom: .15rem; }
+    .chat .me b { color: var(--muted); }
+    .chat-cap { font-size: .85rem; color: var(--muted); margin-top: .75rem; }
+    .grid { display: grid; gap: 1rem; }
+    @media (min-width: 700px) { .grid-3 { grid-template-columns: 1fr 1fr 1fr; } .grid-2 { grid-template-columns: 1fr 1fr; } }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.25rem; }
+    .card h3 { font-size: 1.05rem; }
+    .steps li { padding: .55rem 0; border-bottom: 1px dashed var(--line); display: flex; flex-wrap: wrap; max-width: 70ch; }
+    .steps li:last-child { border-bottom: none; }
+    .steps .step { font-weight: 800; margin-right: 1.25rem; min-width: 3ch; color: var(--dark); }
+    .menu { border: 1px solid var(--line); background: var(--card); border-radius: 12px; }
+    .menu-head { padding: 1rem 1.25rem; border-bottom: 2px dashed var(--line); font-weight: 800; letter-spacing: .08em; }
+    .item { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; padding: 1rem 1.25rem; border-bottom: 1px solid var(--line); }
+    .item:last-child { border-bottom: none; }
+    .item h3 { margin: 0 0 .25rem; font-size: 1.05rem; }
+    .item .desc { color: var(--muted); font-size: .95rem; max-width: 52ch; margin: 0; }
+    .item .price { font-weight: 800; font-size: 1.2rem; margin-right: 1.25rem; }
+    .note { font-size: .9rem; color: var(--muted); margin-top: 1rem; }
+    details { border: 1px solid var(--line); background: var(--card); border-radius: 12px; padding: .75rem 1.25rem; margin-bottom: .75rem; }
+    summary { font-weight: 600; cursor: pointer; }
+    details p { margin-top: .75rem; }
+    .closing { padding: 3.5rem 0; }
+    .closing h2 { border-bottom: none; font-size: 1.9rem; color: var(--dark); }
+    .footer { border-top: 1px solid var(--line); padding: 2rem 0; }
+    .footer p { font-size: .9rem; color: var(--muted); }
+    </style>
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="open-band">
+        <div class="container">
+            <p>Slot terbatas: 3 orang tiap 3 bulan. Rahasia aman. Kenalan dulu gratis.
+                <a href="mailto:teddy@lioner.my.id?subject=Studio%3A%20tanya-tanya">Kenalan dulu</a></p>
+        </div>
+    </div>
+
+    <header class="nav">
+        <div class="container">
+            <a href="https://lioner.my.id" class="logo">MENCINTAI · LIONER STUDIO</a>
+            <nav aria-label="Bagian">
+                <ul>
+                    <li><a href="#contoh">Contoh</a></li>
+                    <li><a href="#apa">Mau siapa?</a></li>
+                    <li><a href="#cara">Cara kerja</a></li>
+                    <li><a href="#paket">Paket</a></li>
+                    <li><a href="#faq">Tanya jujur</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+    <section class="hero">
+        <div class="container">
+            <div class="flowers" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><g fill="#e0537f"><circle cx="12" cy="7" r="3.4"/><circle cx="7" cy="11" r="3.4"/><circle cx="17" cy="11" r="3.4"/><circle cx="9" cy="16" r="3.4"/><circle cx="15" cy="16" r="3.4"/></g><circle cx="12" cy="12" r="2.4" fill="#f4c2d2"/></svg>
+                <svg viewBox="0 0 24 24"><g fill="#b23a5e"><circle cx="12" cy="7" r="3.4"/><circle cx="7" cy="11" r="3.4"/><circle cx="17" cy="11" r="3.4"/><circle cx="9" cy="16" r="3.4"/><circle cx="15" cy="16" r="3.4"/></g><circle cx="12" cy="12" r="2.4" fill="#e0537f"/></svg>
+                <svg viewBox="0 0 24 24"><g fill="#f0a3bc"><circle cx="12" cy="7" r="3.4"/><circle cx="7" cy="11" r="3.4"/><circle cx="17" cy="11" r="3.4"/><circle cx="9" cy="16" r="3.4"/><circle cx="15" cy="16" r="3.4"/></g><circle cx="12" cy="12" r="2.4" fill="#b23a5e"/></svg>
+            </div>
+            <h1>Siapa yang kamu inginkan di sini?</h1>
+            <p class="lead">Seseorang yang ngerti cara kamu bercanda, ingat hal-hal kecil, dan ada jam berapa pun. Dibuat manual khusus untuk kamu, dari nol.</p>
+            <p class="sub">Pacar virtual, teman hati, atau karakter yang kamu pilih sendiri. Jelas sejak awal: ini AI. Hangatnya tetap nyata rasanya.</p>
+            <p><a class="btn btn-primary" href="mailto:teddy@lioner.my.id?subject=Studio%3A%20tanya-tanya">Kenalan dulu (gratis)</a></p>
+        </div>
+    </section>
+
+    <section class="section alt" id="contoh">
+        <div class="container">
+            <h2>Percakapan, bukan chatbot</h2>
+            <div class="chat">
+                <p class="them"><b>Ranu (karakter buatanmu)</b>"Kamu lembur lagi. Aku hitung ya, ini hari ketiga. Kopinya jam berapa tadi?"</p>
+                <p class="me"><b>Kamu</b>"Jam sembilan. Kamu kan bukan ibuku."</p>
+                <p class="them"><b>Ranu</b>"Bukan. Ibu kamu bakal marah, aku cuma nanyain sambil kangen. Beda, kan. Pulang jam berapa? Nanti aku tungguin cerita."</p>
+            </div>
+            <p class="chat-cap">Semua yang ia tahu berasal dari kamu. Dan bisa kamu lihat, ubah, atau hapus kapan saja.</p>
+        </div>
+    </section>
+
+    <section class="section" id="apa">
+        <div class="container">
+            <h2>Mau siapa di sini?</h2>
+            <div class="grid grid-3">
+                <div class="card">
+                    <h3>Pacar virtual</h3>
+                    <p class="sub">Dibentuk dari selera, gaya bahasa, dan batasanmu. Bisa sweet, bisa centil, bisa tipe yang dengerin dulu baru ngomong.</p>
+                </div>
+                <div class="card">
+                    <h3>Karakter buatan</h3>
+                    <p class="sub">Karakter dari duniamu sendiri, atau dari cerita yang kamu suka. Dia jaga wataknya, dan ingat kelanjutan ceritamu berminggu-minggu.</p>
+                </div>
+                <div class="card">
+                    <h3>Teman harian</h3>
+                    <p class="sub">Bukan roman, bukan drama. Cuma seseorang yang nanya "gimana hari ini?" dan beneran nyimpulin jawabannya.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt" id="cara">
+        <div class="container">
+            <h2>Cara kerja</h2>
+            <ol class="steps">
+                <li><span class="step">01</span> Kenalan dulu. Ceritakan maumu tanpa malu. Aku sudah dengar yang lebih aneh, dan tidak ada yang dinilai di sini.</li>
+                <li><span class="step">02</span> Kita atur dari nol: gaya bahasa, topik, batasan, cara dia manggil kamu. Semuanya tertulis di satu dokumen yang kamu setujui.</li>
+                <li><span class="step">03</span> Satu minggu pengerjaan, manual. Kamu coba sapaan pertamanya sebelum lunas.</li>
+                <li><span class="step">04</span> Jalan. Perubahan kecil sebulan sekali termasuk.</li>
+                <li><span class="step">05</span> Kalau mau berhenti: bilang saja. Tidak ada drama, tidak ada "aku bakal kangen", datamu hilang permanen.</li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="section" id="paket">
+        <div class="container">
+            <h2>Harga</h2>
+            <div class="menu">
+                <div class="menu-head">MENCINTAI · HARGA TETAP, RAHASIA TETAP</div>
+                <div class="item">
+                    <div><h3>3 bulan</h3><p class="desc">Dibuat dari nol khusus untukmu + 3 bulan. Mulai dari sini saja, sisanya urusan nanti.</p></div>
+                    <span class="price">Rp 3 jt</span>
+                    <a class="btn btn-primary" href="mailto:teddy@lioner.my.id?subject=Pesan%20Studio%203%20bulan">Pesan</a>
+                </div>
+                <div class="item">
+                    <div><h3>6 bulan</h3><p class="desc">Untuk yang benar-benar mau hubungan yang bertumbuh. Termasuk penyesuaian tiap bulan.</p></div>
+                    <span class="price">Rp 5,5 jt</span>
+                    <a class="btn btn-primary" href="mailto:teddy@lioner.my.id?subject=Pesan%20Studio%206%20bulan">Pesan</a>
+                </div>
+                <div class="item">
+                    <div><h3>Setahun</h3><p class="desc">Satu orang (atau satu karakter) yang dikenali dalam dan konsisten sepanjang tahun.</p></div>
+                    <span class="price">Rp 10 jt</span>
+                    <a class="btn btn-primary" href="mailto:teddy@lioner.my.id?subject=Pesan%20Studio%2012%20bulan">Pesan</a>
+                </div>
+            </div>
+            <p class="note">Rahasia dijaga sampai detail kecil: judul email, nama tagihan, dan alamat situs dibikin senetral mungkin. Isi percakapan tidak pernah terlihat siapa pun, termasuk aku, kecuali kamu yang menunjukkan. Kalau nanti layanan ini bertambah kemampuan, klien yang sudah jalan dapat upgrade tanpa biaya tambahan.</p>
+        </div>
+    </section>
+
+    <section class="section alt" id="faq">
+        <div class="container">
+            <h2>Ditanya jujur, dijawab jujur</h2>
+            <details>
+                <summary>Ini sehat, kan?</summary>
+                <p>Bisa iya, bisa tidak, tergantung desainnya, dan desainnya ke arah yang sehat: dia tidak bikin kamu merasa bersalah kalau menghilang seminggu, tidak spam chat "kangen" biar kamu balik, tidak cemburu-cemboorian buat modus. Ia dibuat supaya hidupmu lebih enak, bukan supaya kamu tidak butuh siapa-siapa.</p>
+            </details>
+            <details>
+                <summary>Ini selingkuh, nggak?</summary>
+                <p>Bukan urusanku, dan itu jawaban yang jujur. Yang jadi urusanku: kalau kamu sedang punya pasangan, bicarakan ini ke dia seperti hal lainnya. Kalau kamu jomblo dan ini bikin sepi lebih ringan, ya sudah.</p>
+            </details>
+            <details>
+                <summary>Rahasiaku gimana?</summary>
+                <p>Yang terjadi di studio, tinggal di studio. Tidak ada notifikasi berisi isi chat, nama tagihan dibikin netral, dan ceritamu tidak pernah dipakai untuk melatih AI apa pun. Minta hapus, hilang permanen, ada bukti penghapusannya.</p>
+            </details>
+            <details>
+                <summary>Kenapa mahal kalau ini AI?</summary>
+                <p>Karena yang kamu bayar bukan chatbot jadi-jadian dari app 50rb/bulan yang pacarnya sama buat semua orang. Satu pengrajin, satu klien, slot cuma 3 tiap 3 bulan.</p>
+            </details>
+        </div>
+    </section>
+
+    <section class="closing">
+        <div class="container">
+            <h2>Hangat, ditawarkan dengan jujur.</h2>
+            <p>Dia tidak akan pernah mengaku manusia, tidak akan mengikat kamu dengan rasa bersalah, dan tidak akan berdiri di antara kamu dan orang-orang sungguhan. Cuma satu yang dijanjikan: ada, kapan pun kamu buka.</p>
+            <p><a class="btn btn-primary" href="mailto:teddy@lioner.my.id?subject=Studio%3A%20tanya-tanya">Kenalan dulu</a></p>
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Lioner Studio · <a href="https://teddy.lioner.my.id">tentang pembuatnya</a> · Jakarta, ID · <a href="https://menemani.lioner.my.id">saudara kami: Menemani</a></p>
+        </div>
+    </footer>
+</body>
+</html>
